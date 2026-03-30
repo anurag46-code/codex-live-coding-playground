@@ -1,0 +1,19 @@
+{
+  "name": "agent-showcase",
+  "version": "1.0.0",
+  "description": "Interactive demos showcasing multi-agent AI capabilities",
+  "scripts": {
+    "dev": "cd codex-playground && npm run dev",
+    "build": "cd codex-playground && npm run build",
+    "build-all": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "showcase",
+    "interactive",
+    "demo"
+  ],
+  "author": "Laude AI Team",
+  "license": "MIT"
+}
